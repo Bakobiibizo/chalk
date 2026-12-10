@@ -37,7 +37,7 @@
   },
   "dependencies": {
     "katex": "^0.18.0",
-    "ws": "^8.18.3"
+    "ws": "^8.23.0"
   },
   "build": {
     "appId": "app.chalk.desktop",
